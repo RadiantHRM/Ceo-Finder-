@@ -1,0 +1,5 @@
+{
+  "name": "CEO Finder",
+  "description": "Upload a list of names and work emails to find the current CEO of their respective companies using AI.",
+  "requestFramePermissions": []
+}
